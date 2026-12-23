@@ -1,0 +1,26 @@
+ERC report (2026-12-23T08:23:15, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(184.15 mm, 43.18 mm): Symbol #PWR010 Pin 1 [Power input, Line]
+    @(198.12 mm, 30.48 mm): Label 'GND'
+[same_local_global_label]: Local and global labels have same name
+    ; warning
+    @(195.58 mm, 25.40 mm): Symbol #PWR024 Pin 1 [Power input, Line]
+    @(198.12 mm, 25.40 mm): Label '+5V'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(198.12 mm, 22.86 mm): Label 'VIN'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(198.12 mm, 27.94 mm): Label '3V3'
+
+ ** ERC messages: 4  Errors 0  Warnings 4
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
